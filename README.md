@@ -25,7 +25,7 @@ This project is a Java console application built to demonstrate core Object-Orie
 1. Clone the repository: `git clone https://github.com/timur817/assignment2-vehicle-system.git`
 2. Go to the project folder: `cd assignment2-vehicle-system`
 3. Compile the source files: `javac -d out src/*.java`
-4. Run the program: `java -cp out Main`ss
+4. Run the program: `java -cp out Main`
 
 ## D. Screenshots
 ![Program Output](docs/screenshots/output.png)
